@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cristina Cornelio</title>
+    <meta
+      name="description"
+      content="Cristina Cornelio, Senior Research Scientist at Samsung AI Cambridge."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="home home-minimal personal-site">
+    <canvas id="network-canvas" aria-hidden="true"></canvas>
+    <nav class="site-nav minimal-nav" aria-label="Primary navigation">
+      <a class="brand" href="./minimal.html">CC</a>
+      <div>
+        <a href="./minimal.html" aria-current="page">Home</a>
+        <a href="./minimal-about.html">About</a>
+        <a href="./minimal-publications.html">Publications</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="personal-hero">
+        <div class="hero-text">
+          <p class="eyebrow">Senior Research Scientist · Samsung AI Cambridge</p>
+          <h1>Cristina Cornelio</h1>
+          <p>
+            I work at the intersection of formal logic and machine learning,
+            with a focus on reasoning, neuro-symbolic AI, automated scientific
+            discovery, language systems, robotics, and decision-making
+            algorithms.
+          </p>
+          <div class="profile-links" aria-label="Profile links">
+            <a href="https://scholar.google.com/citations?user=EP9lmrcAAAAJ&hl=en">Google Scholar</a>
+            <a href="https://dblp.uni-trier.de/pid/137/3340.html">DBLP</a>
+            <a href="https://www.linkedin.com/in/cristina-cornelio-545a8a36/en-us">LinkedIn</a>
+            <a href="https://github.com/corneliocristina">GitHub</a>
+            <a href="https://twitter.com/Cristina__C">X</a>
+            <a href="https://patents.google.com/?inventor=Cristina+Cornelio">Google Patents</a>
+          </div>
+        </div>
+
+        <figure class="portrait-frame">
+          <img src="./cristina-portrait.png" alt="Cristina Cornelio" />
+        </figure>
+      </section>
+
+      <section class="compact-section" aria-labelledby="areas-title">
+        <div class="section-heading">
+          <p class="eyebrow">Research areas</p>
+          <h2 id="areas-title">What I work on</h2>
+        </div>
+
+        <div class="area-grid area-grid-balanced">
+          <a class="area-card" href="./minimal-publications.html#neuro-symbolic">
+            <span>01</span>
+            <h3>Neuro-symbolic AI</h3>
+            <p>Reasoning, theorem proving, constraints, and neural-symbolic inference.</p>
+          </a>
+          <a class="area-card" href="./minimal-publications.html#scientific-discovery">
+            <span>02</span>
+            <h3>Scientific discovery</h3>
+            <p>AI-Hilbert, AI-Descartes, AI-Noether, verification, and theory-guided models.</p>
+          </a>
+          <a class="area-card" href="./minimal-publications.html#robotics">
+            <span>03</span>
+            <h3>Robotics & planning</h3>
+            <p>Planning, failure detection, recovery, and reasoning over actions and states.</p>
+          </a>
+          <a class="area-card" href="./minimal-publications.html#language-knowledge">
+            <span>04</span>
+            <h3>Language, retrieval & knowledge graphs</h3>
+            <p>RAG, QA, document intelligence, graph-based retrieval, and discourse.</p>
+          </a>
+          <a class="area-card output-card" href="./minimal-publications.html#preferences-allocation">
+            <span>05</span>
+            <h3>Preferences & allocation</h3>
+            <p>Preference-aware decision systems, voting, aggregation, and kidney exchange.</p>
+          </a>
+          <a class="area-card output-card" href="./minimal-publications.html#patents">
+            <span>06</span>
+            <h3>Patents & inventions</h3>
+            <p>Applied AI inventions around symbolic discovery, reasoning, tables, and models.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+    <script src="./graph-bg.js"></script>
+  </body>
+</html>
