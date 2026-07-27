@@ -2527,3 +2527,216 @@ p {
 .personal-site .publication-hero h1 {
   font-size: clamp(2.5rem, 5vw, 4.25rem);
 }
+
+/* Rajdhani typography selected from the font study. */
+.personal-site,
+.personal-site button,
+.personal-site input,
+.personal-site select,
+.personal-site textarea {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 500;
+}
+
+.personal-site :is(
+    a,
+    b,
+    button,
+    figcaption,
+    h1,
+    h2,
+    h3,
+    h4,
+    li,
+    p,
+    span,
+    strong
+  ) {
+  font-family: "Rajdhani", sans-serif !important;
+}
+
+.personal-site .hero-text h1 {
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  line-height: 0.84;
+  text-transform: uppercase;
+}
+
+.personal-site .section-heading h2,
+.personal-site .about-contact-intro h1,
+.personal-site .publication-hero h1 {
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 0.9;
+  text-transform: none;
+}
+
+.personal-site .area-grid h3,
+.personal-site .pub-thread-heading h2 {
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.personal-site .timeline-vertical h2,
+.personal-site .paper-list a {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.personal-site .timeline-vertical h2 {
+  font-size: clamp(1.1rem, 1.7vw, 1.5rem);
+  line-height: 1.15;
+}
+
+.personal-site .eyebrow,
+.personal-site .paper-meta,
+.personal-site .timeline span,
+.personal-site .area-grid span,
+.personal-site .pub-thread-heading > span {
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.personal-site .site-nav a,
+.personal-site .profile-links a,
+.personal-site .pub-index a,
+.personal-site .cv-actions a,
+.personal-site .paper-actions a,
+.personal-site .paper-actions button,
+.personal-site .full-list-link a {
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+
+.personal-site .hero-text > p:not(.eyebrow),
+.personal-site .lead,
+.personal-site .area-grid p,
+.personal-site .paper-list p,
+.personal-site .pub-thread-heading p,
+.personal-site .timeline-vertical p,
+.personal-site .about-contact-details > p:not(.eyebrow) {
+  font-weight: 500;
+}
+
+.personal-site .bibtex-content,
+.personal-site .bibtex-content pre,
+.personal-site .bibtex-content code,
+.personal-site .bibtex-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important;
+}
+
+/* Compact patent index, sized to accommodate the complete twelve-item list. */
+.personal-site .patent-list {
+  gap: 0.7rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.personal-site .patent-list article {
+  border-radius: 0.65rem;
+  min-height: 0;
+  padding: 0.85rem;
+}
+
+.personal-site .patent-list .paper-meta {
+  font-size: 0.68rem;
+  margin-bottom: 0.5rem;
+}
+
+.personal-site .patent-list .paper-title {
+  font-size: clamp(0.94rem, 1.15vw, 1.08rem);
+  line-height: 1.18;
+}
+
+.personal-site .patent-list .paper-actions {
+  padding-top: 0.75rem;
+}
+
+.personal-site .patent-list .paper-actions a {
+  font-size: 0.58rem;
+}
+
+/* Keep the publication topics in two deliberate, balanced rows. */
+.personal-site .pub-index {
+  display: grid;
+  gap: 0.6rem;
+  max-width: none;
+}
+
+.personal-site .pub-index-row {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+}
+
+.personal-site .pub-index-row a {
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .personal-site .patent-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .personal-site .minimal-nav {
+    align-items: center;
+    border-radius: 999px;
+    flex-direction: row;
+    min-height: 0;
+    padding: 0.45rem;
+  }
+
+  .personal-site .minimal-nav .brand,
+  .personal-site .minimal-nav::after {
+    flex: 0 0 2.25rem;
+    height: 2.25rem;
+    width: 2.25rem;
+  }
+
+  .personal-site .minimal-nav > div {
+    flex-wrap: nowrap;
+  }
+
+  .personal-site .minimal-nav a:not(.brand) {
+    font-size: 0.82rem;
+    padding: 0.58rem 0.72rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .personal-site .minimal-nav {
+    top: 0.5rem;
+    width: calc(100vw - 1rem);
+  }
+
+  .personal-site .minimal-nav::after {
+    display: none;
+  }
+
+  .personal-site .minimal-nav > div {
+    flex: 1;
+    justify-content: flex-end;
+  }
+
+  .personal-site .minimal-nav a:not(.brand) {
+    font-size: 0.76rem;
+    padding: 0.52rem 0.58rem;
+  }
+
+  .personal-site .pub-index-row {
+    align-items: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .personal-site .pub-index-row a {
+    text-align: center;
+    white-space: normal;
+  }
+
+  .personal-site .patent-list {
+    grid-template-columns: 1fr;
+  }
+}
